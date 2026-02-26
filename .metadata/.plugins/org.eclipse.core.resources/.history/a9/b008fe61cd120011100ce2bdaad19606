@@ -1,0 +1,10 @@
+package com.rec.vk;
+
+public class Order {
+	public Order(int i, String string, int j) {
+		// TODO Auto-generated constructor stub
+	}
+	int id;
+	String name;
+	int amount;
+}

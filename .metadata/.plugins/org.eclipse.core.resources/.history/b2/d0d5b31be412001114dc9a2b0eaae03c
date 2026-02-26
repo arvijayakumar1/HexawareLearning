@@ -1,0 +1,9 @@
+package com.vk.organization.util;
+
+public class DBConnection {
+	public static Connection getConnection() {
+		// Simulate getting a database connection
+		System.out.println("Getting database connection...");
+		return new Connection();
+	}
+}

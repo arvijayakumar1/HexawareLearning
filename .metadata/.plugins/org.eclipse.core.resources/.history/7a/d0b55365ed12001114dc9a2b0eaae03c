@@ -1,0 +1,16 @@
+package com.vk.organization;
+
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+
+import com.vk.organization.service.OrderService;
+
+public class MainApplication {
+
+	public static void main(String[] args) {
+		OrderService orderService = new OrderService();
+		ExecutorService executor = Executors.newFixedThreadPool(3);
+
+	}
+
+}

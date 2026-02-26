@@ -1,0 +1,13 @@
+package com.vk.organization.util;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+
+public class DBConnection {
+	public static Connection getConnection() {
+		// Simulate getting a database connection
+		System.out.println("Getting database connection...");
+		
+		return DriverManager.getConnection("jdbc:mysql://localhost:3306/orderms", "root", "password");
+	}
+}

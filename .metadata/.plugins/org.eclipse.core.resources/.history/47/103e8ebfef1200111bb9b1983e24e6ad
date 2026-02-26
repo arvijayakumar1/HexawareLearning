@@ -1,0 +1,23 @@
+package com.vk.organization.thread;
+
+import com.vk.organization.model.Order;
+import com.vk.organization.service.OrderService;
+
+public class OrderTask {
+	private OrderService orderService;
+	private Order order;
+	public OrderTask(OrderService orderService, Order order) {
+		super();
+		this.orderService = orderService;
+		this.order = order;
+	}
+	
+	public void run() {
+		orderService.placeOrder(order);
+	}
+	
+	static void execute(Runnable task) {
+		new Thread(task).start();
+	}
+	
+}

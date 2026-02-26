@@ -1,0 +1,9 @@
+package com.vk.organization.dao;
+
+import com.vk.organization.model.Order;
+
+public class OrderDAO {
+	public static void saveOrder(Order order) {
+		String sql = "INSERT INTO orders (username, product, quantity) VALUES (?, ?, ?)";
+	}
+}

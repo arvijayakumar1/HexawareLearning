@@ -1,0 +1,10 @@
+package com.vk.organization.service;
+
+public class OrderService1 {
+public int calculateTotal(int price, int quantity) {
+	return price * quantity;
+}
+
+pubic String placeOrder(String username, String product, int quantity) {
+	return "Order placed for " + username + ": " + quantity + " of " + product;
+}

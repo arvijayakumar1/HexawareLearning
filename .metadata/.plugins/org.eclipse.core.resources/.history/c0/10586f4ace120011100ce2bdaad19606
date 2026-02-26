@@ -1,0 +1,7 @@
+package com.rec.vk;
+
+public interface Calculator {
+
+	char[] add(int i, int j);
+
+}

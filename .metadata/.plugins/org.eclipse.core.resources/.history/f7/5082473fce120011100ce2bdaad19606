@@ -1,0 +1,7 @@
+package com.rec.vk;
+
+public class LambdaDemo {
+public static void main(String[] args) {
+	
+}
+}

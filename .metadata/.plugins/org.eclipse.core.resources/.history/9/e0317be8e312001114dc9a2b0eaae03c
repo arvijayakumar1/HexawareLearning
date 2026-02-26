@@ -1,0 +1,5 @@
+package com.vk.organization.util;
+
+public class DBConnection {
+
+}

@@ -1,0 +1,15 @@
+package com.vk.organization.service;
+
+public class OrderService {
+	private int stock = 10;
+	
+	public synchronized void placeOrder(Order order) {
+		System.out.println("Placing order for " + quantity + " " + product);
+		if (quantity > stock) {
+			System.out.println("Not enough stock for " + product);
+			return;
+		}
+		stock -= quantity;
+		System.out.println("Order placed for " + quantity + " " + product);
+	}
+}

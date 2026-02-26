@@ -1,0 +1,7 @@
+package com.vk.organization.service;
+
+public class OrderService1 {
+public int calculateTotal(int price, int quantity) {
+	return price * quantity;
+}
+}

@@ -1,0 +1,6 @@
+package com.vk.organization.util;
+
+import java.sql.Connection;
+public class DBConnection {
+
+}

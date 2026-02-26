@@ -1,0 +1,8 @@
+package com.vk.organization.service;
+
+public class OrderService {
+	private int stock = 10;
+	
+	public synchronized void placeOrder(Order order) {
+	
+	}

@@ -1,0 +1,12 @@
+package com.vk.organization;
+
+import com.vk.organization.service.OrderService;
+
+public class MainApplication {
+
+	public static void main(String[] args) {
+		OrderService orderService = new OrderService();
+
+	}
+
+}

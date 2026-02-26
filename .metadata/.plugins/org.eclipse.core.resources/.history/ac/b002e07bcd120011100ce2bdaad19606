@@ -1,0 +1,12 @@
+package com.rec.vk;
+
+public class Order {
+	public Order(int i, String string, int j) {
+		this.id=i;
+		this.name=string;
+		this.amount=j;
+	}
+	int id;
+	String name;
+	int amount;
+}
